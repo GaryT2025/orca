@@ -94,7 +94,7 @@ export function MobileBotPanel(props: {
   const { bot } = props.routeBot
   const [tab, setTab] = useState<PanelTab>('items')
   const pager = useOptionPager<PanelPage>()
-  const { message, showToast } = useTransientToast()
+  const { message, action, showToast } = useTransientToast()
   const automations = useBotPanelAutomations(props, pager, showToast)
   const [sheet, setSheet] = useState<BotItemSheet | null>(null)
   const [selected, setSelected] = useState<ReadonlySet<string>>(new Set())
@@ -380,7 +380,11 @@ export function MobileBotPanel(props: {
         <View style={styles.root}>
           <OptionPager pager={pager} main={main} page={pageNode} fill />
           {/* The sheet already sits spacing.lg above the home indicator; the toast lands there too. */}
-          <TransientToast message={message} bottomInset={shownItem ? boxHeight : -spacing.lg} />
+          <TransientToast
+            message={message}
+            action={action}
+            bottomInset={shownItem ? boxHeight : -spacing.lg}
+          />
         </View>
       </BottomDrawer>
       <MobileBotItemSheets
