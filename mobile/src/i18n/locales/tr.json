@@ -7666,7 +7666,10 @@
       "connectorFix": "Oturum açın veya sorunu düzeltin",
       "questions": "{{count}} soru",
       "signInApps": "{{count}} uygulamada oturum açın",
-      "listSeparator": ", "
+      "listSeparator": ", ",
+      "sent": "“{{answer}}” gönderildi",
+      "answer": "Yanıtla…",
+      "changed": "Yanıtınız gönderilmeden önce değişti. Yeniden kontrol edin."
     },
     "waits": {
       "cancel": "İptal",

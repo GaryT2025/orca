@@ -254,6 +254,9 @@ export function MobileBotPanel(props: {
             chat: props.treeActions.openChat,
             worker: openWorker,
             access: review,
+            ...(props.accessRequests
+              ? { decline: (request) => props.accessRequests!.decide(request, 'declined') }
+              : {}),
             connector: showSettings
           }}
           client={props.client}
