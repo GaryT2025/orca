@@ -40,6 +40,8 @@ export type QueuedRigProviderOptions = {
   /** The first acquisition hands back a kept agent that had already ended (`KEPT_ENDED`);
    *  `during-startup`: its open fails as its connection closes. */
   endedBeforeAcquire?: true | 'during-startup'
+  /** Puts real provider code ahead of the scripted provider (its opener before each acquire). */
+  wrapAdapter?: (scripted: StructuredAgentSessionAdapter) => StructuredAgentSessionAdapter
 }
 
 export const KEPT_ENDED_GENERATION = 'kept-ended'
@@ -206,7 +208,8 @@ export function createQueuedRigProvider(
     return (await host().currentWork(sessionId))?.working() ?? false
   }
 
-  const adapter = options.starting ? scripted : startsWhenPublished(scripted, host)
+  const started = options.starting ? scripted : startsWhenPublished(scripted, host)
+  const adapter = options.wrapAdapter?.(started) ?? started
 
   function finishCompact(): void {
     const { command } = compact.mock.calls.at(-1)![0]
