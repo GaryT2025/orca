@@ -234,6 +234,8 @@ export type PersistedUIState = {
   worktreeCardsIntroNoticeSeen?: boolean
   /** One-shot sidebar line saying the default branch is hidden; set on Show or dismiss. */
   defaultBranchHiddenNoticeSeen?: boolean
+  /** One-shot sidebar note inviting Experimental v1 users to preview Experimental v2 worktree cards; set when shown. */
+  worktreeCardsV2IntroNoticeSeen?: boolean
   /** Retired launch card for the speech model update; kept because a paired client from that build still sends it. */
   speechModelUpdateNoticeSeen?: boolean
   /** One-shot pane banner explaining Claude Code's own diff panel; set when the user closes it. */

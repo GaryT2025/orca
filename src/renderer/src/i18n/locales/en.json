@@ -86,9 +86,10 @@
     "worktreeCardsUpdateNotice": {
       "newLabel": "New",
       "title": "Worktree cards",
+      "exampleChildren": "1 child",
       "statusCaption": "Title flags agents that need you",
       "childrenCaption": "Parents sum up child worktrees",
-      "unreadCaption": "<label>Bold title:</label> unread",
+      "unreadCaption": "<label>Blue dot:</label> unread",
       "dismiss": "Dismiss"
     },
     "worktreeCardsIntroNotice": {
@@ -119,6 +120,13 @@
       "revealedToast": "Showing default branch",
       "revealedToastDescription": "Hide it again from Workspace options, under Filters.",
       "undo": "Undo"
+    },
+    "worktreeCardsV2IntroNotice": {
+      "title": "Try Experimental v2",
+      "body": "Folded agent marks, inline child chips, and bold unread titles on a cleaner card.",
+      "keep": "Keep v2",
+      "useV1": "Keep v1",
+      "laterToast": "Try Experimental v2 any time from Workspace options › Card style"
     },
     "revealFiltered": {
       "title": "Reveal hidden workspace?",
@@ -332,7 +340,8 @@
       "needsYou": "Needs you",
       "failed": "Failed",
       "workspaceUnread": "Unread in this workspace",
-      "unreadTab": "Unread tab"
+      "unreadTab": "Unread tab",
+      "detailsRow": "Details row"
     },
     "agentMarkStack": {
       "summary": "{{agents}} · {{status}}"
@@ -9816,7 +9825,8 @@
             "copy": "Choose how workspace cards look in the sidebar.",
             "ariaLabel": "Card style",
             "classic": "Classic",
-            "experimental": "Experimental"
+            "experimentalV1": "Experimental v1",
+            "experimentalV2": "Experimental v2"
           },
           "appRail": {
             "title": "App rail",

@@ -263,6 +263,7 @@ export const UiUpdateFields = lazyZodSchema(() =>
       worktreeCardsUpdateNoticeSeen: z.boolean().optional(),
       worktreeCardsIntroNoticeSeen: z.boolean().optional(),
       defaultBranchHiddenNoticeSeen: z.boolean().optional(),
+      worktreeCardsV2IntroNoticeSeen: z.boolean().optional(),
       speechModelUpdateNoticeSeen: z.boolean().optional(),
       claudeDiffPanelNoticeSeen: z.boolean().optional(),
       claudeAccountSignInNoticeSeen: z.boolean().optional(),

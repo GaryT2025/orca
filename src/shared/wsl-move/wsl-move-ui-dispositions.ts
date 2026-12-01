@@ -162,6 +162,7 @@ export const UI_STATE_GLOBAL_FIELDS = [
   'worktreeCardsUpdateNoticeSeen',
   'worktreeCardsIntroNoticeSeen',
   'defaultBranchHiddenNoticeSeen',
+  'worktreeCardsV2IntroNoticeSeen',
   'speechModelUpdateNoticeSeen',
   'claudeDiffPanelNoticeSeen',
   'claudeAccountSignInNoticeSeen',
