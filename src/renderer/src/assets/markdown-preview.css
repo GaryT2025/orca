@@ -548,6 +548,8 @@
 
 .markdown-body details.orca-details > summary::after {
   display: inline-block;
+  direction: ltr;
+  unicode-bidi: isolate;
   margin-inline-start: 0.35em;
   color: var(--muted-foreground);
   content: '\203A';
