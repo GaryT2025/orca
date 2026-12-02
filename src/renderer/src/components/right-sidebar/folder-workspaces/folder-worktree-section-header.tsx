@@ -80,9 +80,6 @@ export function FolderWorktreeSectionHeader({
           onClick={onToggle}
           className="flex min-w-0 items-center gap-1.5 text-left after:absolute after:inset-0 focus-visible:outline-none focus-visible:after:ring-1 focus-visible:after:ring-inset focus-visible:after:ring-ring"
         >
-          <ChevronRight
-            className={`size-3 shrink-0 text-muted-foreground ${expanded ? 'rotate-90' : ''}`}
-          />
           <FolderGit2 className="size-3.5 shrink-0 text-muted-foreground" />
           <span className="min-w-0 truncate text-[13px] font-semibold" title={repoName}>
             {repoName}
@@ -93,6 +90,9 @@ export function FolderWorktreeSectionHeader({
               {worktreeName}
             </span>
           )}
+          <ChevronRight
+            className={`size-3 shrink-0 text-muted-foreground transition-transform ${expanded ? 'rotate-90' : ''}`}
+          />
         </button>
         <Tooltip>
           <TooltipTrigger asChild>

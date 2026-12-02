@@ -176,6 +176,12 @@ export function SshPortsPanel({
             className="flex items-center gap-1 w-full text-left mb-1"
             onClick={() => setForwardedCollapsed((v) => !v)}
           >
+            <span className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+              {t('auto.components.right.sidebar.PortsPanel.ddbe58d74e', 'Forwarded')}
+            </span>
+            <span className="text-[10px] text-muted-foreground/60 ml-1">
+              {allForwards.length + unrestoredForwards.length}
+            </span>
             <ChevronRight
               size={12}
               className={cn(
@@ -183,12 +189,6 @@ export function SshPortsPanel({
                 !forwardedCollapsed && 'rotate-90'
               )}
             />
-            <span className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
-              {t('auto.components.right.sidebar.PortsPanel.ddbe58d74e', 'Forwarded')}
-            </span>
-            <span className="text-[10px] text-muted-foreground/60 ml-1">
-              {allForwards.length + unrestoredForwards.length}
-            </span>
           </button>
           {!forwardedCollapsed &&
             allForwards.map((entry) => (
@@ -218,6 +218,10 @@ export function SshPortsPanel({
             className="flex items-center gap-1 w-full text-left mb-1"
             onClick={() => setDetectedCollapsed((v) => !v)}
           >
+            <span className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+              {t('auto.components.right.sidebar.PortsPanel.36b1b2984a', 'Detected')}
+            </span>
+            <span className="text-[10px] text-muted-foreground/60 ml-1">{allDetected.length}</span>
             <ChevronRight
               size={12}
               className={cn(
@@ -225,10 +229,6 @@ export function SshPortsPanel({
                 !detectedCollapsed && 'rotate-90'
               )}
             />
-            <span className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
-              {t('auto.components.right.sidebar.PortsPanel.36b1b2984a', 'Detected')}
-            </span>
-            <span className="text-[10px] text-muted-foreground/60 ml-1">{allDetected.length}</span>
           </button>
           {!detectedCollapsed &&
             allDetected.map((port) => (

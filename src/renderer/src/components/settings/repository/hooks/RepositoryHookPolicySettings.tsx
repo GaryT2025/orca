@@ -240,10 +240,12 @@ export function RepositoryHookCommandSourceSetting({
         }}
       >
         <div className="flex items-center gap-2">
-          <ChevronRight className="size-3.5 text-muted-foreground transition-transform group-open:rotate-90" />
-          <h5 className="text-sm font-semibold">
-            {t('auto.components.settings.RepositoryHooksSection.c9bc1bfd8f', 'Advanced')}
-          </h5>
+          <span className="inline-flex items-center gap-1.5">
+            <h5 className="text-sm font-semibold">
+              {t('auto.components.settings.RepositoryHooksSection.c9bc1bfd8f', 'Advanced')}
+            </h5>
+            <ChevronRight className="size-3.5 text-muted-foreground transition-transform group-open:rotate-90" />
+          </span>
           <span className="text-xs text-muted-foreground">
             {t(
               'auto.components.settings.RepositoryHooksSection.bbbd6e0bc4',
@@ -255,7 +257,7 @@ export function RepositoryHookCommandSourceSetting({
           {getCommandSourceLabel(selectedPolicy, t)}
         </span>
       </summary>
-      <div className="space-y-5 pt-4 pl-5.5">
+      <div className="space-y-5 pt-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="space-y-1">
             <p className="text-sm font-medium">

@@ -145,6 +145,7 @@ export default function ImportedWorktreesVisibilityLine({
           'hover:bg-worktree-sidebar-accent hover:text-worktree-sidebar-accent-foreground'
         )}
       >
+        <span className="min-w-0 flex-1 truncate">{lineText}</span>
         <Button
           type="button"
           variant="ghost"
@@ -174,7 +175,6 @@ export default function ImportedWorktreesVisibilityLine({
             aria-hidden="true"
           />
         </Button>
-        <span className="min-w-0 flex-1 truncate">{lineText}</span>
         {hostContextLabel ? (
           <span className="inline-flex min-w-0 shrink items-center gap-1">
             {hostContextHostId ? (

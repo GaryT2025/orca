@@ -264,41 +264,14 @@ export function BotChatTreeGroup({
               }
             }}
           />
-          {/* A chat with workers: its source icon turns into the fold chevron on hover, and stays one while unfolded. */}
-          <span className="relative flex h-5 w-4 shrink-0 items-center justify-center">
+          <span className="flex h-5 w-4 shrink-0 items-center justify-center">
             <BotChatStatusSlot
               chat={chat}
               stop={stopIndex.bySession.get(chat.chatId) ?? null}
-              className={cn(
-                'h-5 w-4',
-                // Hidden exactly while the chevron over it shows: on hover, or while it has focus.
-                foldable &&
-                  'group-hover/bot-chat:invisible group-has-[[data-fold]:focus-visible]/bot-chat:invisible',
-                open && 'invisible'
-              )}
+              className="h-5 w-4"
               iconClassName="size-3.5"
               onClick={pressRow}
             />
-            {foldable ? (
-              <button
-                type="button"
-                data-fold=""
-                aria-expanded={open}
-                aria-label={
-                  open
-                    ? t('bots.chats.fold', 'Fold {{name}}', { name: title })
-                    : t('bots.chats.unfold', 'Unfold {{name}}', { name: title })
-                }
-                className={cn(
-                  'absolute inset-0',
-                  FOLD_TOGGLE_CLASS,
-                  !open && 'opacity-0 group-hover/bot-chat:opacity-100 focus-visible:opacity-100'
-                )}
-                onClick={toggleFold}
-              >
-                <ChevronRight className={cn('size-3.5', open && 'rotate-90')} />
-              </button>
-            ) : null}
           </span>
           <span className="min-w-0 flex-1 pl-1">
             <span className="flex min-w-0 items-center gap-1.5">
@@ -335,6 +308,27 @@ export function BotChatTreeGroup({
                   className="absolute top-1/2 right-0 -translate-y-1/2"
                 />
               </span>
+              {foldable ? (
+                <button
+                  type="button"
+                  data-fold=""
+                  aria-expanded={open}
+                  aria-label={
+                    open
+                      ? t('bots.chats.fold', 'Fold {{name}}', { name: title })
+                      : t('bots.chats.unfold', 'Unfold {{name}}', { name: title })
+                  }
+                  className={cn(
+                    'relative z-10 flex size-5 shrink-0 items-center justify-center',
+                    FOLD_TOGGLE_CLASS
+                  )}
+                  onClick={toggleFold}
+                >
+                  <ChevronRight
+                    className={cn('size-3.5 transition-transform', open && 'rotate-90')}
+                  />
+                </button>
+              ) : null}
             </span>
             <span className="flex min-w-0 items-center gap-2">
               <span className="min-w-0 flex-1 truncate text-2xs text-muted-foreground">

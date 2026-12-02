@@ -49,14 +49,14 @@ export function SshForwardedPortsSection({
           onClick={() => setCollapsed((value) => !value)}
           aria-expanded={!collapsed}
         >
-          <ChevronRight
-            size={12}
-            className={cn('text-muted-foreground transition-transform', !collapsed && 'rotate-90')}
-          />
           <span className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
             {t('auto.components.right.sidebar.PortsPanel.ddbe58d74e', 'Forwarded')}
           </span>
           {count > 0 && <span className="ml-1 text-[10px] text-muted-foreground/60">{count}</span>}
+          <ChevronRight
+            size={12}
+            className={cn('text-muted-foreground transition-transform', !collapsed && 'rotate-90')}
+          />
         </button>
         <Button
           type="button"

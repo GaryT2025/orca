@@ -13,7 +13,7 @@ import { useTranslate } from '@/i18n/use-translate'
 // Why: the label track's 0 minimum keeps a long label from widening the table, while the
 // fixed parts still set the table's minimum width so rows cover them in a narrow pane.
 const TABLE_BAND_ROW_CLASS =
-  'grid min-w-0 grid-flow-col grid-cols-[auto_minmax(0,max-content)] auto-cols-max whitespace-nowrap'
+  'grid min-w-0 grid-flow-col grid-cols-[minmax(0,max-content)] auto-cols-max whitespace-nowrap'
 
 type Props = {
   group: ProjectGroup
@@ -59,10 +59,10 @@ export default function ProjectGroupHeader({
       <span
         className={cn('items-center gap-2', inTable ? TABLE_BAND_ROW_CLASS : 'flex sticky left-3')}
       >
-        {expanded ? <ChevronDown className="size-3.5" /> : <ChevronRight className="size-3.5" />}
         <span ref={labelRef} className={cn('font-medium', inTable && 'truncate')}>
           {label}
         </span>
+        {expanded ? <ChevronDown className="size-3.5" /> : <ChevronRight className="size-3.5" />}
         <span className="rounded-full border border-border/50 bg-background px-1.5 text-[10px] text-muted-foreground">
           {group.rows.length}
         </span>

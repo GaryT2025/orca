@@ -20,11 +20,11 @@ export function BrowserPasswordNeverList({
     <Collapsible>
       <CollapsibleTrigger asChild>
         <Button type="button" variant="ghost" size="xs">
-          <ChevronRight className="transition-transform in-data-[state=open]:rotate-90" />
           {t('settings.browser.passwords.neverHeading', 'Never saved for {{count}} sites', {
             count: origins.length,
             defaultValue_one: 'Never saved for {{count}} site'
           })}
+          <ChevronRight className="transition-transform in-data-[state=open]:rotate-90" />
         </Button>
       </CollapsibleTrigger>
       <CollapsibleContent>

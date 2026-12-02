@@ -202,11 +202,6 @@ export function PortsStatusSegment(): React.JSX.Element {
                     setExternalOpen((value) => !value)
                   }}
                 >
-                  {externalOpen ? (
-                    <ChevronDown className="size-3" />
-                  ) : (
-                    <ChevronRight className="size-3" />
-                  )}
                   <span>
                     {t(
                       'auto.components.status.bar.PortsStatusSegment.7dac3ecc9d',
@@ -214,6 +209,11 @@ export function PortsStatusSegment(): React.JSX.Element {
                     )}
                   </span>
                   <span className="ml-auto font-mono text-[10px]">{externalPorts.length}</span>
+                  {externalOpen ? (
+                    <ChevronDown className="size-3" />
+                  ) : (
+                    <ChevronRight className="size-3" />
+                  )}
                 </button>
                 {externalOpen && (
                   <div className="px-1 pb-1">
