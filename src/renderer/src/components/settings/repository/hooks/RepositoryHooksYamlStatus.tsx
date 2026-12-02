@@ -185,7 +185,7 @@ function YamlScriptsDisclosure({
         )}
       </div>
       <CollapsibleContent>
-        <pre className="mt-2 ml-5.5 overflow-x-auto whitespace-pre-wrap break-words rounded-lg border border-border/50 bg-muted/30 p-3 font-mono text-[11.5px] leading-5 text-foreground">
+        <pre className="mt-2 overflow-x-auto whitespace-pre-wrap break-words rounded-lg border border-border/50 bg-muted/30 p-3 font-mono text-[11.5px] leading-5 text-foreground">
           {loaded ? renderYamlScriptPreview(yamlHooks, presentation) : presentation.template}
         </pre>
       </CollapsibleContent>

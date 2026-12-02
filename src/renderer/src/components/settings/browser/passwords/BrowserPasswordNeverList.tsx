@@ -19,7 +19,7 @@ export function BrowserPasswordNeverList({
   return (
     <Collapsible>
       <CollapsibleTrigger asChild>
-        <Button type="button" variant="ghost" size="xs">
+        <Button type="button" variant="ghost" size="xs" className="-ml-1.5">
           {t('settings.browser.passwords.neverHeading', 'Never saved for {{count}} sites', {
             count: origins.length,
             defaultValue_one: 'Never saved for {{count}} site'
@@ -30,7 +30,7 @@ export function BrowserPasswordNeverList({
       <CollapsibleContent>
         <div className="mt-1 divide-y divide-border/50">
           {origins.map((origin) => (
-            <div key={origin} className="flex items-center gap-3 py-1.5 pl-5">
+            <div key={origin} className="flex items-center gap-3 py-1.5">
               <div className="min-w-0 flex-1 truncate text-xs">{browserPasswordHostOf(origin)}</div>
               <Button type="button" variant="ghost" size="xs" onClick={() => onRemove(origin)}>
                 {t('settings.browser.passwords.removeNever', 'Remove')}

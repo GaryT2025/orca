@@ -240,12 +240,12 @@ export function RepositoryHookCommandSourceSetting({
         }}
       >
         <div className="flex items-center gap-2">
-          <span className="inline-flex items-center gap-1.5">
+          <div className="inline-flex items-center gap-1.5">
             <h5 className="text-sm font-semibold">
               {t('auto.components.settings.RepositoryHooksSection.c9bc1bfd8f', 'Advanced')}
             </h5>
             <ChevronRight className="size-3.5 text-muted-foreground transition-transform group-open:rotate-90" />
-          </span>
+          </div>
           <span className="text-xs text-muted-foreground">
             {t(
               'auto.components.settings.RepositoryHooksSection.bbbd6e0bc4',

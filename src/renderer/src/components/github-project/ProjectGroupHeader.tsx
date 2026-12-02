@@ -59,13 +59,17 @@ export default function ProjectGroupHeader({
       <span
         className={cn('items-center gap-2', inTable ? TABLE_BAND_ROW_CLASS : 'flex sticky left-3')}
       >
-        <span ref={labelRef} className={cn('font-medium', inTable && 'truncate')}>
+        <span ref={labelRef} className={cn('min-w-0 font-medium', inTable && 'truncate')}>
           {label}
         </span>
-        {expanded ? <ChevronDown className="size-3.5" /> : <ChevronRight className="size-3.5" />}
-        <span className="rounded-full border border-border/50 bg-background px-1.5 text-[10px] text-muted-foreground">
+        <span className="shrink-0 rounded-full border border-border/50 bg-background px-1.5 text-[10px] text-muted-foreground">
           {group.rows.length}
         </span>
+        {expanded ? (
+          <ChevronDown className="size-3.5 shrink-0" />
+        ) : (
+          <ChevronRight className="size-3.5 shrink-0" />
+        )}
         {dateRange ? <span className="text-[10px] text-muted-foreground">{dateRange}</span> : null}
         {isCurrent ? (
           <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-1.5 text-[10px] text-emerald-700 dark:text-emerald-300">
