@@ -290,7 +290,31 @@ export function BotChatTreeGroup({
               ) : null}
               <span className="flex-1" />
               {/* The ⋯ takes the time's place on hover, flush to the same edge, so nothing moves. */}
-              <span className="flex shrink-0 items-center">
+              <span className="relative flex shrink-0 items-center">
+                {foldable ? (
+                  <button
+                    type="button"
+                    data-fold=""
+                    aria-expanded={open}
+                    aria-label={
+                      open
+                        ? t('bots.chats.fold', 'Fold {{name}}', { name: title })
+                        : t('bots.chats.unfold', 'Unfold {{name}}', { name: title })
+                    }
+                    className={cn(
+                      'z-10 size-5',
+                      FOLD_TOGGLE_CLASS,
+                      open
+                        ? 'relative mr-0.5 opacity-100'
+                        : 'pointer-events-none absolute top-1/2 right-full mr-0.5 -translate-y-1/2 bg-background opacity-0 group-hover/bot-chat:pointer-events-auto group-hover/bot-chat:bg-accent group-hover/bot-chat:opacity-100 focus-visible:pointer-events-auto focus-visible:opacity-100'
+                    )}
+                    onClick={toggleFold}
+                  >
+                    <ChevronRight
+                      className={cn('size-3.5 transition-transform', open && 'rotate-90')}
+                    />
+                  </button>
+                ) : null}
                 <span className="group/chat-end relative flex h-5 min-w-6 shrink-0 items-center justify-end">
                   {chat.lastActiveAt > 0 ? (
                     <span
@@ -309,30 +333,6 @@ export function BotChatTreeGroup({
                     className="absolute top-1/2 right-0 -translate-y-1/2"
                   />
                 </span>
-                {foldable ? (
-                  <button
-                    type="button"
-                    data-fold=""
-                    aria-expanded={open}
-                    aria-label={
-                      open
-                        ? t('bots.chats.fold', 'Fold {{name}}', { name: title })
-                        : t('bots.chats.unfold', 'Unfold {{name}}', { name: title })
-                    }
-                    className={cn(
-                      'relative z-10 h-5',
-                      FOLD_TOGGLE_CLASS,
-                      open
-                        ? 'ml-0.5 w-5 opacity-100'
-                        : 'w-0 overflow-hidden opacity-0 group-hover/bot-chat:ml-0.5 group-hover/bot-chat:w-5 group-hover/bot-chat:overflow-visible group-hover/bot-chat:opacity-100 focus-visible:ml-0.5 focus-visible:w-5 focus-visible:overflow-visible focus-visible:opacity-100'
-                    )}
-                    onClick={toggleFold}
-                  >
-                    <ChevronRight
-                      className={cn('size-3.5 transition-transform', open && 'rotate-90')}
-                    />
-                  </button>
-                ) : null}
               </span>
             </span>
             <span className="flex min-w-0 items-center gap-2">
