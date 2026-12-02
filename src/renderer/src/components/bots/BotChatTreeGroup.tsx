@@ -306,7 +306,7 @@ export function BotChatTreeGroup({
                       FOLD_TOGGLE_CLASS,
                       open
                         ? 'relative mr-0.5 opacity-100'
-                        : 'pointer-events-none absolute top-1/2 right-full mr-0.5 -translate-y-1/2 bg-background opacity-0 group-hover/bot-chat:pointer-events-auto group-hover/bot-chat:bg-accent group-hover/bot-chat:opacity-100 focus-visible:pointer-events-auto focus-visible:opacity-100'
+                        : 'pointer-events-none absolute top-1/2 right-full mr-0.5 -translate-y-1/2 bg-sidebar opacity-0 group-hover/bot-chat:pointer-events-auto group-hover/bot-chat:bg-accent group-hover/bot-chat:opacity-100 focus-visible:pointer-events-auto focus-visible:opacity-100'
                     )}
                     onClick={toggleFold}
                   >
