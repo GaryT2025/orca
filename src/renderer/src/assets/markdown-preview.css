@@ -560,6 +560,8 @@
 }
 
 .markdown-body details.orca-details > summary:dir(rtl)::after {
+  margin-inline-start: 0;
+  margin-right: 0.35em;
   transform: scaleX(-1);
 }
 
