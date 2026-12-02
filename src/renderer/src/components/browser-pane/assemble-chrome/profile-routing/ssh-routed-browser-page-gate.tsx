@@ -79,7 +79,7 @@ export function SshRoutedBrowserPageGate({
             {state.errorKind === 'unknown' ? (
               // Keep raw diagnostic errors collapsed beneath plain-language recovery.
               <details className="group max-w-full text-xs leading-5 text-muted-foreground">
-                <summary className="inline-flex cursor-pointer list-none items-center gap-1 select-none [&::-webkit-details-marker]:hidden">
+                <summary className="flex w-full cursor-pointer list-none items-center justify-center gap-1 select-none [&::-webkit-details-marker]:hidden">
                   {t('browser.sshRoute.showDetails', 'Show details')}
                   <ChevronRight
                     aria-hidden="true"

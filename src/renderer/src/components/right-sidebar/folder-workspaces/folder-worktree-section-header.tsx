@@ -122,7 +122,7 @@ export function FolderWorktreeSectionHeader({
         </div>
       </span>
       {showSummaryRow && (
-        <span className="flex w-full min-w-0 items-center gap-1 pl-[2.375rem] pr-1 text-muted-foreground">
+        <span className="flex w-full min-w-0 items-center gap-1 pl-5 pr-1 text-muted-foreground">
           {branch && (
             <span className="flex min-w-0 items-center gap-1 rounded-full border border-input px-1.5">
               <GitBranch className="size-3 shrink-0" />

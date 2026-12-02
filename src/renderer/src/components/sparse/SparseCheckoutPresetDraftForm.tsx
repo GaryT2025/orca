@@ -121,7 +121,7 @@ export function SparseCheckoutPresetDraftForm({
           </p>
         </div>
         <details className="group space-y-2 text-xs text-muted-foreground">
-          <summary className="inline-flex cursor-pointer list-none items-center gap-1 [&::-webkit-details-marker]:hidden">
+          <summary className="flex w-full cursor-pointer list-none items-center gap-1 [&::-webkit-details-marker]:hidden">
             {t('sparsePreset.details', 'What gets checked out?')}
             <ChevronRight
               aria-hidden="true"

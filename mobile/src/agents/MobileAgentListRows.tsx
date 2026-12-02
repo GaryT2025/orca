@@ -385,7 +385,7 @@ const stylesSheet = themedStyleSheet((colors) => ({
     alignItems: 'center',
     gap: spacing.sm,
     minHeight: 44,
-    paddingLeft: HOME_ROW_TEXT_INSET - 4,
+    paddingLeft: HOME_ROW_TEXT_INSET,
     paddingRight: spacing.lg
   },
   foldLabel: { fontSize: 14, color: colors.textSecondary }

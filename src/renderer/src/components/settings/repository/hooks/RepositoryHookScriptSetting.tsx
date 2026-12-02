@@ -40,7 +40,7 @@ function EnvironmentVariableReference(): React.JSX.Element {
   const envVars = getEnvVars(t)
   return (
     <details className="group space-y-1.5 text-xs text-muted-foreground">
-      <summary className="inline-flex cursor-pointer list-none items-center gap-1 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring [&::-webkit-details-marker]:hidden">
+      <summary className="flex w-full cursor-pointer list-none items-center gap-1 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring [&::-webkit-details-marker]:hidden">
         {t(
           'components.settings.repositoryHooks.availableEnvVars',
           'Available environment variables'
